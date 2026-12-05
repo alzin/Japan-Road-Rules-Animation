@@ -75,7 +75,8 @@ voices, so the app asks them for a much smaller value.
 ## Support the project
 
 If this guide helped you prepare for driving in Japan, you can support it on
-[Ko-fi](https://ko-fi.com/alzin). Support is optional and buys no priority on
+[Ko-fi](https://ko-fi.com/alzin),
+[PayPal](https://paypal.me/ghaithalzin) or [card via Stripe](https://buy.stripe.com/9B6bJ2e9Deue0PT7nN7N600). Support is optional and buys no priority on
 issues or pull requests; corrections to the rules are just as welcome.
 
 ## Disclaimer
