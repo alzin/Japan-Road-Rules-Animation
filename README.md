@@ -72,6 +72,12 @@ crowded caption should sound only a little brisker than the voice's normal pace:
 Apple's engine and Android honour `utterance.rate` far more literally than Windows
 voices, so the app asks them for a much smaller value.
 
+## Support the project
+
+If this guide helped you prepare for driving in Japan, you can support it on
+[Ko-fi](https://ko-fi.com/alzin). Support is optional and buys no priority on
+issues or pull requests; corrections to the rules are just as welcome.
+
 ## Disclaimer
 
 This is an educational project, not legal advice. Rules and penalties change;
